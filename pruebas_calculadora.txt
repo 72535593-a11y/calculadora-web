@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: Suma
+ok 1 - Suma
+  ---
+  duration_ms: 1.337047
+  type: 'test'
+  ...
+# Subtest: Resta
+ok 2 - Resta
+  ---
+  duration_ms: 0.209127
+  type: 'test'
+  ...
+# Subtest: Multiplicación
+ok 3 - Multiplicación
+  ---
+  duration_ms: 0.121354
+  type: 'test'
+  ...
+# Subtest: División
+ok 4 - División
+  ---
+  duration_ms: 0.171059
+  type: 'test'
+  ...
+# Subtest: Negativos
+ok 5 - Negativos
+  ---
+  duration_ms: 0.21766
+  type: 'test'
+  ...
+# Subtest: Decimales
+ok 6 - Decimales
+  ---
+  duration_ms: 0.115716
+  type: 'test'
+  ...
+# Subtest: División entre cero
+ok 7 - División entre cero
+  ---
+  duration_ms: 2.158162
+  type: 'test'
+  ...
+# Subtest: Entrada inválida
+ok 8 - Entrada inválida
+  ---
+  duration_ms: 0.196949
+  type: 'test'
+  ...
+# Subtest: Operación inválida
+ok 9 - Operación inválida
+  ---
+  duration_ms: 2.356263
+  type: 'test'
+  ...
+# Subtest: Desbordamiento
+ok 10 - Desbordamiento
+  ---
+  duration_ms: 0.562393
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 105.419679
