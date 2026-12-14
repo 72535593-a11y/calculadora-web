@@ -57,6 +57,6 @@ jobs:
 
       - name: Publicar imagen en GHCR
         run: |
-          IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}/calculadora-web:latest"
+          IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}:latest"
           docker build -t "$IMAGE" .
           docker push "$IMAGE"
